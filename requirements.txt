@@ -1,0 +1,10 @@
+snscrape
+pyspark>=3.0.0
+pandas
+matplotlib
+seaborn
+plotly
+streamlit
+unicodedata2
+numpy
+ntscraper
